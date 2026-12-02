@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://kaa.micro.blog/2026/12/01/rudyard-kiplings-poem-if-recitated/",
+				
+				"content_html": "<p><a href=\"https://m.youtube.com/watch?v=RhLxh0YgxRY&amp;pp=ygUSbWljaGFlbCBjYWluZSBwb2Vt&amp;ra=m\">Rudyard Kipling&rsquo;s poem IF, recitated by Sir Michael Caine.</a> As a father, I really want to read this to the boys at the right time for it to land.</p>\n",
+				"content_text": "[Rudyard Kipling's poem IF, recitated by Sir Michael Caine.](https://m.youtube.com/watch?v=RhLxh0YgxRY&pp=ygUSbWljaGFlbCBjYWluZSBwb2Vt&ra=m) As a father, I really want to read this to the boys at the right time for it to land.\n",
+				"date_published": "2026-12-01T22:19:52-05:00",
+				"url": "https://www.kaa.bz/2026/12/01/rudyard-kiplings-poem-if-recitated/"
+			},
+			{
 				"id": "http://kaa.micro.blog/2026/11/29/lamb-tagine-for-dinner-today/",
 				
 				"content_html": "<p>🥘 Lamb tagine for dinner today. Was super easy to make. I would have wanted to make it a little spicier (not enough cayenne for my liking but I have picky eaters).</p>\n",
@@ -33,8 +41,8 @@
 			{
 				"id": "http://kaa.micro.blog/2026/11/28/tis-the-season/",
 				
-				"content_html": "<p>‘Tis the season…</p>\n<img src=\"uploads/2026/img-6303.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "‘Tis the season…\n\n\n<img src=\"uploads/2026/img-6303.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>‘Tis the season…</p>\n<img src=\"https://cdn.uploads.micro.blog/2509/2026/img-6303.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "‘Tis the season…\n\n\n<img src=\"https://cdn.uploads.micro.blog/2509/2026/img-6303.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-11-28T22:55:52-05:00",
 				"url": "https://www.kaa.bz/2026/11/28/tis-the-season/",
 				"tags": ["Photos"]
